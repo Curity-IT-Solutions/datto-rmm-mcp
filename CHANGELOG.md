@@ -1,5 +1,16 @@
 ## [Unreleased]
 
+### Added
+
+- **`datto_find_device` tool:** lightweight device lookup by hostname (exact or
+  partial match, optional site filter, configurable max results) that resolves a
+  hostname to a device UID plus a compact summary (site, online status, internal
+  IP, OS, last seen, portal URL). Uses the Datto RMM API's server-side hostname
+  filter instead of enumerating the full device inventory. Returns an explicit
+  "No devices found" error on zero matches rather than an empty success.
+  Idea and original implementation by [@DDePuy2015](https://github.com/DDePuy2015)
+  in [#54](https://github.com/wyre-technology/datto-rmm-mcp/pull/54).
+
 ### Fixed
 
 - **SDK:** bumped `@wyre-technology/node-datto-rmm` to
